@@ -1,1 +1,1 @@
-# First-AI
+# Simple-AI First project
